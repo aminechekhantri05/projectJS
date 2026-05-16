@@ -1,0 +1,258 @@
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #f4f1eb;
+    color: #1a1a1a;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #1a1a1a;
+    color: #fff;
+    padding: 1.2rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+header p {
+    font-size: 0.85rem;
+    color: #aaa;
+    margin-top: 3px;
+}
+
+.school {
+    font-size: 0.8rem;
+    color: #888;
+    text-align: right;
+}
+
+.container {
+    display: flex;
+    flex: 1;
+}
+
+nav.sidebar {
+    width: 220px;
+    background-color: #fff;
+    border-right: 1.5px solid #e0dbd0;
+    padding: 2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+nav.sidebar a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0.65rem 1rem;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    color: #555;
+    transition: background 0.2s, color 0.2s;
+}
+
+nav.sidebar a:hover {
+    background-color: #f4f1eb;
+    color: #1a1a1a;
+}
+
+nav.sidebar a.active {
+    background-color: #1a1a1a;
+    color: #fff;
+    font-weight: 500;
+}
+
+main.content {
+    flex: 1;
+    padding: 2.5rem 2rem;
+}
+
+.welcome-section {
+    margin-bottom: 2rem;
+}
+
+.welcome-section h2 {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.welcome-section p {
+    font-size: 0.95rem;
+    color: #666;
+}
+
+.game-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.info-card {
+    background: #fff;
+    border: 1.5px solid #e0dbd0;
+    border-radius: 14px;
+    padding: 0.85rem 1.5rem;
+    min-width: 120px;
+    text-align: center;
+}
+
+.info-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #888;
+    margin-bottom: 4px;
+}
+
+.info-value {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.restart-btn {
+    padding: 0.65rem 1.4rem;
+    background: #1a1a1a;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.restart-btn:hover {
+    background: #333;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    max-width: 520px;
+}
+
+.card {
+    width: 100%;
+    aspect-ratio: 1;
+    cursor: pointer;
+    perspective: 600px;
+}
+
+.card-inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.4s ease;
+    border-radius: 12px;
+}
+
+.card.flipped .card-inner {
+    transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    backface-visibility: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    border: 1.5px solid #e0dbd0;
+}
+
+.card-front {
+    background-color: #1a1a1a;
+    color: #f4f1eb;
+    font-size: 1.4rem;
+    font-family: 'Syne', sans-serif;
+}
+
+.card-back {
+    background-color: #fff;
+    transform: rotateY(180deg);
+}
+
+.card.matched .card-back {
+    background-color: #dcfce7;
+    border-color: #86efac;
+}
+
+.win-message {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+}
+
+.win-message.show {
+    display: flex;
+}
+
+.win-box {
+    background: #fff;
+    border-radius: 20px;
+    padding: 3rem 2.5rem;
+    text-align: center;
+    max-width: 340px;
+    width: 90%;
+}
+
+.win-icon {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+
+.win-box h3 {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.win-box p {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+}
+
+footer {
+    background-color: #fff;
+    border-top: 1.5px solid #e0dbd0;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.8rem;
+    color: #aaa;
+}

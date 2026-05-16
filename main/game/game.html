@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Memory Game</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="game.css" />
+</head>
+<body>
+
+  <header>
+    <div>
+      <h1>📚 Student Dashboard</h1>
+      <p>Your personal space to manage tasks and track your grades</p>
+    </div>
+    <div class="school">
+      <p>OFPPT — Développement Digital</p>
+      <p>1ère Année · 2025/2026</p>
+    </div>
+  </header>
+
+  <div class="container">
+
+    </nav>
+    <nav class="sidebar">
+      <a href="../html.html">🏠 Home</a>
+      <a href="../todolist/main.html">✅ To Do List</a>
+      <a href="../grades/grades.html">🧮 Grade Calculator</a>
+      <a href="../pomodoro/pomodoro.html">⏱️ Pomodoro Timer</a>
+      <a href="https://notebooklm.google.com" target="_blank">🤖 NotebookLM</a>
+      <a href="../resources/resource.html">🌐 Resources</a>
+      <a href="../memory/memory.html">🧠 Memory Game</a>
+    </nav>
+
+    <main class="content">
+
+      <div class="welcome-section">
+        <h2>🧠 Memory Game</h2>
+        <p>Flip the cards and find all matching pairs!</p>
+      </div>
+
+      <div class="game-info">
+        <div class="info-card">
+          <div class="info-label">Moves</div>
+          <div class="info-value" id="moves">0</div>
+        </div>
+        <div class="info-card">
+          <div class="info-label">Pairs Found</div>
+          <div class="info-value" id="pairs">0 / 8</div>
+        </div>
+        <button class="restart-btn" id="restart-btn">↺ Restart</button>
+      </div>
+
+      <div class="board" id="board"></div>
+
+      <div class="win-message" id="win-message">
+        <div class="win-box">
+          <div class="win-icon">🎉</div>
+          <h3>You Won!</h3>
+          <p id="win-text"></p>
+          <button class="restart-btn" id="win-restart">Play Again</button>
+        </div>
+      </div>
+
+    </main>
+
+  </div>
+
+  <footer>
+    <p>Made by [AMINE CHEKHANTRI] · 1ère Année DD · 2025/2026</p>
+  </footer>
+
+  <script src="game.js"></script>
+</body>
+</html>

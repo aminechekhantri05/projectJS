@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Grade Calculator</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="grades.css" />
+</head>
+<body>
+
+  <header>
+    <div>
+      <h1>📚 Student Dashboard</h1>
+      <p>Your personal space to manage tasks and track your grades</p>
+    </div>
+    <div class="school">
+      <p>OFPPT — Développement Digital</p>
+      <p>1ère Année · 2025/2026</p>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <nav class="sidebar">
+  <a href="../html.html">🏠 Home</a>
+  <a href="../todolist/main.html">✅ To Do List</a>
+  <a href="../grades/grades.html">🧮 Grade Calculator</a>
+  <a href="../pomodoro/pomodoro.html">⏱️ Pomodoro Timer</a>
+  <a href="https://notebooklm.google.com" target="_blank">🤖 NotebookLM</a>
+  <a href="../resources/resource.html">🌐 Resources</a>
+        <a href="/game/game.html">🧠 Memory Game</a>
+
+</nav>
+
+    <main class="content">
+
+      <div class="welcome-section">
+        <h2>🧮 Notes Programmation JavaScript</h2>
+        <p>Ajoutez les notes des stagiaires et calculez les moyennes.</p>
+      </div>
+
+      <div class="add-section">
+        <h3>Ajouter un stagiaire</h3>
+        <div class="form-row">
+          <input type="text" id="nom" placeholder="Nom de stagiaire" />
+          <input type="number" id="cc1" placeholder="CC1" />
+          <input type="number" id="cc2" placeholder="CC2" />
+          <input type="number" id="cc3" placeholder="CC3" />
+          <input type="number" id="efm" placeholder="EFM" />
+          <button class="add-btn" onclick="ajouterStagiaire()" id="add">+ Ajouter</button>
+          <button class="update-btn" onclick="confirmer()" id="update">💾 Modifier</button>
+        </div>
+      </div>
+
+      <div class="table-box">
+        <table>
+          <thead>
+            <tr>
+              <th>Nom de stagiaire</th>
+              <th>CC1</th>
+              <th>CC2</th>
+              <th>CC3</th>
+              <th>EFM</th>
+              <th>Moyenne</th>
+              <th>Validation</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+
+      <div id="statistique"></div>
+
+    </main>
+
+  </div>
+
+  <footer>
+    <p>Made by [AMINE CHEKHANTRI] · 1ère Année DD · 2025/2026</p>
+  </footer>
+
+  <script src="./index.js"></script>
+</body>
+</html>

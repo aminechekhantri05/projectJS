@@ -1,0 +1,259 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #f4f1eb;
+  color: #1a1a1a;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background-color: #1a1a1a;
+  color: #fff;
+  padding: 1.2rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header h1 {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+header p {
+  font-size: 0.85rem;
+  color: #aaa;
+  margin-top: 3px;
+}
+
+.school {
+  font-size: 0.8rem;
+  color: #888;
+  text-align: right;
+}
+
+.container {
+  display: flex;
+  flex: 1;
+}
+
+nav.sidebar {
+  width: 220px;
+  background-color: #fff;
+  border-right: 1.5px solid #e0dbd0;
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+nav.sidebar a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0.65rem 1rem;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  color: #555;
+  transition: background 0.2s, color 0.2s;
+}
+
+nav.sidebar a:hover {
+  background-color: #f4f1eb;
+  color: #1a1a1a;
+}
+
+nav.sidebar a.active {
+  background-color: #1a1a1a;
+  color: #fff;
+  font-weight: 500;
+}
+
+main.content {
+  flex: 1;
+  padding: 2.5rem 2rem;
+}
+
+.welcome-section {
+  margin-bottom: 2rem;
+}
+
+.welcome-section h2 {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.welcome-section p {
+  font-size: 0.95rem;
+  color: #666;
+}
+
+.timer-card {
+  background: #fff;
+  border: 1.5px solid #e0dbd0;
+  border-radius: 14px;
+  padding: 3rem 2rem;
+  max-width: 420px;
+  text-align: center;
+}
+
+.mode-btns {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 2.5rem;
+}
+
+.mode-btn {
+  padding: 0.5rem 1.2rem;
+  border: 1.5px solid #e0dbd0;
+  border-radius: 20px;
+  background: transparent;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.85rem;
+  cursor: pointer;
+  color: #555;
+  transition: all 0.2s;
+}
+
+.mode-btn:hover {
+  background: #f4f1eb;
+}
+
+.mode-btn.active {
+  background: #1a1a1a;
+  color: #fff;
+  border-color: #1a1a1a;
+}
+
+.timer-display {
+  font-family: 'Syne', sans-serif;
+  font-size: 5rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 2.5rem;
+  color: #1a1a1a;
+}
+
+.timer-btns {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.start-btn {
+  padding: 0.7rem 2rem;
+  background: #1a1a1a;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.start-btn:hover {
+  background: #333;
+}
+
+.reset-btn {
+  padding: 0.7rem 2rem;
+  background: transparent;
+  color: #1a1a1a;
+  border: 1.5px solid #1a1a1a;
+  border-radius: 8px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.reset-btn:hover {
+  background: #1a1a1a;
+  color: #fff;
+}
+
+.session-info {
+  font-size: 0.85rem;
+  color: #888;
+}
+
+.session-info span {
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+footer {
+  background-color: #fff;
+  border-top: 1.5px solid #e0dbd0;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.8rem;
+  color: #aaa;
+}
+#dark-btn {
+  margin-top: auto;
+  padding: 0.65rem 1rem;
+  border: 1.5px solid #e0dbd0;
+  border-radius: 10px;
+  background: transparent;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: #555;
+  text-align: left;
+}
+
+#dark-btn:hover {
+  background-color: #f4f1eb;
+}
+
+body.dark {
+  background-color: #1a1a1a;
+  color: #f4f1eb;
+}
+
+body.dark header {
+  background-color: #111;
+}
+
+body.dark nav.sidebar {
+  background-color: #222;
+  border-color: #333;
+}
+
+body.dark nav.sidebar a {
+  color: #aaa;
+}
+
+body.dark nav.sidebar a:hover {
+  background-color: #333;
+  color: #fff;
+}
+
+body.dark nav.sidebar a.active {
+  background-color: #f4f1eb;
+  color: #1a1a1a;
+}
+
+body.dark footer {
+  background-color: #222;
+  border-color: #333;
+}
+
+body.dark .welcome-section p {
+  color: #aaa;
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pomodoro Timer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="pomodoro.css" />
+</head>
+<body>
+
+  <header>
+    <div>
+      <h1>📚 Student Dashboard</h1>
+      <p>Your personal space to manage tasks and track your grades</p>
+    </div>
+    <div class="school">
+      <p>OFPPT — Développement Digital</p>
+      <p>1ère Année · 2025/2026</p>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <nav class="sidebar">
+  <a href="../html.html">🏠 Home</a>
+  <a href="../todolist/main.html">✅ To Do List</a>
+  <a href="../grades/grades.html">🧮 Grade Calculator</a>
+  <a href="../pomodoro/pomodoro.html">⏱️ Pomodoro Timer</a>
+  <a href="https://notebooklm.google.com" target="_blank">🤖 NotebookLM</a>
+  <a href="../resources/resource.html">🌐 Resources</a>
+        <a href="../game/game.html">🧠 Memory Game</a>
+
+</nav>
+
+    <main class="content">
+
+      <div class="welcome-section">
+        <h2>⏱️ Pomodoro Timer</h2>
+        <p>Study for 25 minutes, then take a 5 minute break.</p>
+      </div>
+
+      <div class="timer-card">
+
+        <div class="mode-btns">
+          <button class="mode-btn active" id="btn-study">Study 25min</button>
+          <button class="mode-btn" id="btn-break">Break 5min</button>
+        </div>
+
+        <div class="timer-display" id="timer-display">25:00</div>
+
+        <div class="timer-btns">
+          <button class="start-btn" id="start-btn">▶ Start</button>
+          <button class="reset-btn" id="reset-btn">↺ Reset</button>
+        </div>
+
+        <div class="session-info">
+          <p>Sessions completed today: <span id="session-count">0</span></p>
+        </div>
+
+      </div>
+
+    </main>
+
+  </div>
+
+  <footer>
+    <p>Made by [AMINE CHEKHANTRI] · 1ère Année DD · 2025/2026</p>
+  </footer>
+
+  <script src="pomodoro.js"></script>
+  <script src="../dark.js"></script>
+</body>
+</html>

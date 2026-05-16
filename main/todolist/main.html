@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <div>
+      <h1>📚 Student Dashboard</h1>
+      <p>Your personal space to manage tasks and track your grades</p>
+    </div>
+    <div class="school">
+      <p>OFPPT — Développement Digital</p>
+      <p>1ère Année · 2025/2026</p>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <nav class="sidebar">
+       <a href="../html.html">🏠 Home</a>
+       <a href="../todolist/main.html">✅ To Do List</a>
+       <a href="../grades/grades.html">🧮 Grade Calculator</a>
+       <a href="../pomodoro/pomodoro.html">⏱️ Pomodoro Timer</a>
+       <a href="https://notebooklm.google.com" target="_blank">🤖 NotebookLM</a>
+       <a href="../resources/resource.html">🌐 Resources</a>
+      <a href="./game/game.html">🧠 Memory Game</a>
+
+    </nav>
+
+    <main class="content">
+
+      <div class="welcome-section">
+        <h2>✅ My Study Tasks</h2>
+        <p>Track your homework and assignments</p>
+      </div>
+
+      <div class="stats">
+        <div class="stat-card total-card">
+          <div class="stat-label">Total</div>
+          <div class="stat-value" id="total-count">0</div>
+        </div>
+        <div class="stat-card done-card">
+          <div class="stat-label">Done</div>
+          <div class="stat-value" id="done-count">0</div>
+        </div>
+        <div class="stat-card todo-card">
+          <div class="stat-label">Remaining</div>
+          <div class="stat-value" id="todo-count">0</div>
+        </div>
+      </div>
+
+      <div class="add-section">
+        <h2>Add a new task</h2>
+        <div class="form-row">
+          <input type="text" id="task-title" placeholder="Task title (e.g. Math homework)" />
+          <select id="task-subject">
+            <option value="math">Math</option>
+            <option value="science">Science</option>
+            <option value="arabic">Arabic</option>
+            <option value="history">History</option>
+            <option value="other">Other</option>
+          </select>
+          <select id="task-priority">
+            <option value="high">High priority</option>
+            <option value="medium">Medium priority</option>
+            <option value="low">Low priority</option>
+          </select>
+          <button id="add-btn">+ Add</button>
+        </div>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="todo">To Do</button>
+        <button class="filter-btn" data-filter="done">Done</button>
+        <button class="filter-btn" data-filter="high">High priority</button>
+        <button class="filter-btn" data-filter="math">Math</button>
+        <button class="filter-btn" data-filter="science">Science</button>
+      </div>
+
+      <div id="task-list"></div>
+
+      <div id="empty-state">
+        <div class="empty-icon">📭</div>
+        <p>No tasks yet. Add your first task above!</p>
+      </div>
+
+    </main>
+
+  </div>
+
+  <footer>
+    <p>Made by [AMINE CHEKHANTRI] · 1ère Année DD · 2025/2026</p>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="../dark.js"></script>
+</body>
+</html>
